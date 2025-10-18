@@ -1,0 +1,7 @@
+.login-button {
+  height: 56px;
+  padding: 0 32px; /* remove vertical padding */
+  display: flex; /* flexbox for centering */
+  align-items: center; /* vertical center */
+  justify-content: center; /* horizontal center */
+}

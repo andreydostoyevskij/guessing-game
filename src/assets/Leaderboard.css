@@ -1,0 +1,41 @@
+.leaderboard-container {
+  padding: 24px;
+  text-align: center;
+  color: #f5f5f5;
+}
+
+.leaderboard-title {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 24px;
+}
+
+.leaderboard-table {
+  margin: 0 auto;
+  border-collapse: collapse;
+  width: 80%;
+  background-color: #1f2937; /* dark gray */
+  color: white;
+  border: 1px solid #6b7280; /* gray border */
+}
+
+.leaderboard-table th,
+.leaderboard-table td {
+  padding: 12px 16px;
+  border: 1px solid #6b7280;
+}
+
+.leaderboard-table th {
+  background-color: #374151; /* darker header */
+  font-weight: bold;
+}
+
+.leaderboard-table tr:nth-child(even) {
+  background-color: #111827; /* alternate row */
+}
+
+.back-link {
+  display: block;
+  margin-top: 24px;
+  text-decoration: none;
+}
